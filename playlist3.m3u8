@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="http://cdn.epg.one/epg.xml.gz"
 #EXTINF:0 tvg-rec="0",Первый канал UHD
 #EXTGRP:Общие
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/19241/index.m3u8
@@ -1304,6 +1304,9 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/915/index.m3u8
 #EXTINF:0 tvg-rec="3",Любимое HD
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/2106/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинопремьера HD
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/224/index.m3u8
 #EXTINF:0 tvg-rec="3",Киноужас HD
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/2056/index.m3u8
@@ -1367,15 +1370,39 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/101/index.m3u8
 #EXTINF:0 tvg-rec="7",.sci-fi
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/110/index.m3u8
+#EXTINF:0 tvg-rec="7",Киномикс
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/509/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносемья
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/125/index.m3u8
+#EXTINF:0 tvg-rec="7",Родное Кино
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/126/index.m3u8
 #EXTINF:0 tvg-rec="7",Viju TV1000 Action
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/131/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинохит
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/516/index.m3u8
 #EXTINF:0 tvg-rec="7",Amedia 2
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/510/index.m3u8
+#EXTINF:0 tvg-rec="7",Наше Новое Кино
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/517/index.m3u8
 #EXTINF:0 tvg-rec="7",ТВ 21
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/525/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинокомедия
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/145/index.m3u8
+#EXTINF:0 tvg-rec="7",Индийское Кино
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/146/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносерия
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/148/index.m3u8
 #EXTINF:0 tvg-rec="7",Русский иллюзион
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/547/index.m3u8
@@ -1403,6 +1430,9 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/556/index.m3u8
 #EXTINF:0 tvg-rec="7",Viju TV1000
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/132/index.m3u8
+#EXTINF:0 tvg-rec="7",Мужское Кино
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/164/index.m3u8
 #EXTINF:0 tvg-rec="7",Hollywood
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/557/index.m3u8
@@ -1427,6 +1457,9 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/907/index.m3u8
 #EXTINF:0 tvg-rec="7",Любимое Кино
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/722/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносвидание
+#EXTGRP:Кино
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/728/index.m3u8
 #EXTINF:0 tvg-rec="7",Кино ТВ
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/732/index.m3u8
@@ -3848,6 +3881,9 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/2102/index.m3u8
 #EXTINF:0 tvg-rec="7",Авто Плюс
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/151/index.m3u8
+#EXTINF:0 tvg-rec="7",Кухня
+#EXTGRP:Познавательные
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/152/index.m3u8
 #EXTINF:0 tvg-rec="3",Нано ТВ HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/2135/index.m3u8
@@ -4538,6 +4574,9 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/5015/index.m3u8
 #EXTINF:0 tvg-rec="3",Playboy TV
 #EXTGRP:Взрослые
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/527/index.m3u8
+#EXTINF:0 tvg-rec="3",Русская Ночь
+#EXTGRP:Взрослые
+http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/147/index.m3u8
 #EXTINF:0 tvg-rec="3",Brazzers TV Europe Россия
 #EXTGRP:Взрослые
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/910/index.m3u8
