@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="http://cdn.epg.one/epg.xml.gz"
 #EXTINF:0 tvg-rec="7",Первый канал
 #EXTGRP:Общие
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/127/index.m3u8
