@@ -713,9 +713,6 @@ https://b1.vipl.one/hls/v2cam6fkzte9/755.m3u8
 #EXTINF:0 tvg-id="759" tvg-logo="http://epg.cdntv.online/img/759.png" group-title="Украина", ПЕРШИЙ
 #EXTGRP:Украина
 https://b1.vipl.one/hls/v2cam6fkzte9/759.m3u8
-#EXTINF:0 tvg-id="761" tvg-logo="http://epg.cdntv.online/img/761.png" group-title="Украина", KVARTAL TV
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/761.m3u8
 #EXTINF:0 tvg-id="770" tvg-logo="http://epg.cdntv.online/img/770.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Беларусь", Беларусь 1
 #EXTGRP:Беларусь
 https://b1.vipl.one/hls/v2cam6fkzte9/770.m3u8
@@ -734,27 +731,15 @@ https://b1.vipl.one/hls/v2cam6fkzte9/779.m3u8
 #EXTINF:0 tvg-id="780" tvg-logo="http://epg.cdntv.online/img/780.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Беларусь", РТР-Беларусь
 #EXTGRP:Беларусь
 https://b1.vipl.one/hls/v2cam6fkzte9/780.m3u8
-#EXTINF:0 tvg-id="785" tvg-logo="http://epg.cdntv.online/img/785.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", Интер
+#EXTINF:0 tvg-id="785" tvg-logo="http://epg.cdntv.online/img/785.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", Интер Плюс
 #EXTGRP:Украина
 https://b1.vipl.one/hls/v2cam6fkzte9/785.m3u8
-#EXTINF:0 tvg-id="799" tvg-logo="http://epg.cdntv.online/img/799.png" group-title="Украина", Zoom
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/799.m3u8
 #EXTINF:0 tvg-id="800" tvg-logo="http://epg.cdntv.online/img/800.png" group-title="Украина", Сварожичи
 #EXTGRP:Украина
 https://b1.vipl.one/hls/v2cam6fkzte9/800.m3u8
 #EXTINF:0 tvg-id="801" tvg-logo="http://epg.cdntv.online/img/801.png" group-title="Украина", 8 Канал
 #EXTGRP:Украина
 https://b1.vipl.one/hls/v2cam6fkzte9/801.m3u8
-#EXTINF:0 tvg-id="810" tvg-logo="http://epg.cdntv.online/img/810.png" group-title="Украина", Суспільне Дніпро
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/810.m3u8
-#EXTINF:0 tvg-id="811" tvg-logo="http://epg.cdntv.online/img/811.png" group-title="Украина", Суспільне Запоріжжя
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/811.m3u8
-#EXTINF:0 tvg-id="812" tvg-logo="http://epg.cdntv.online/img/812.png" group-title="Украина", Суспільне Культура
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/812.m3u8
 #EXTINF:0 tvg-id="849" tvg-logo="http://epg.cdntv.online/img/849.png" group-title="Украина", Lale
 #EXTGRP:Украина
 https://b1.vipl.one/hls/v2cam6fkzte9/849.m3u8
@@ -779,9 +764,6 @@ https://b1.vipl.one/hls/v2cam6fkzte9/883.m3u8
 #EXTINF:0 tvg-id="897" tvg-logo="http://epg.cdntv.online/img/897.png" group-title="Кинозалы", Маша и Медведь
 #EXTGRP:Кинозалы
 https://b1.vipl.one/hls/v2cam6fkzte9/897.m3u8
-#EXTINF:0 tvg-id="972" tvg-logo="http://epg.cdntv.online/img/972.png" group-title="Украина", Суспільне Одеса
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/972.m3u8
 #EXTINF:0 tvg-id="985" tvg-logo="http://epg.cdntv.online/img/985.png" group-title="Новостные", France 24
 #EXTGRP:Новостные
 https://b1.vipl.one/hls/v2cam6fkzte9/985.m3u8
