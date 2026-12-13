@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://epg.cdntv.online/lite.xml.gz"
-#EXTINF:0,Дата формирования: 10.12.2026 17:28
+#EXTINF:0,Дата формирования: 13.12.2026 16:33
 https://raw.githubusercontent.com/vasja76/playlist-generator/main/date.m3u8
 #EXTINF:0 tvg-id="1" tvg-logo="http://epg.cdntv.online/img/1.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные", Первый канал
 #EXTGRP:Федеральные
@@ -82,9 +82,6 @@ https://b1.vipl.one/hls/v2cam6fkzte9/688.m3u8
 #EXTINF:0 tvg-id="770" tvg-logo="http://epg.cdntv.online/img/770.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Беларусь", Беларусь 1
 #EXTGRP:Беларусь
 https://b1.vipl.one/hls/v2cam6fkzte9/770.m3u8
-#EXTINF:0 tvg-id="785" tvg-logo="http://epg.cdntv.online/img/785.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", Интер
-#EXTGRP:Украина
-https://b1.vipl.one/hls/v2cam6fkzte9/785.m3u8
 #EXTINF:0 tvg-id="996" tvg-logo="http://epg.cdntv.online/img/996.png" group-title="Познавательные", Вопросы и ответы
 #EXTGRP:Познавательные
 https://b1.vipl.one/hls/v2cam6fkzte9/996.m3u8
