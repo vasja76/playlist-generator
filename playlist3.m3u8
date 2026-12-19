@@ -1085,28 +1085,28 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/32243/index.m3u
 #EXTINF:0 tvg-rec="7",VF Сериалы Турции
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/9123/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Скорая помощь
+#EXTINF:0 tvg-rec="0",НТВ Скорая помощь
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/134/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Пёс
+#EXTINF:0 tvg-rec="0",НТВ Пёс
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/165/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Пять минут тишины
+#EXTINF:0 tvg-rec="0",НТВ Пять минут тишины
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/166/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Первый отдел
+#EXTINF:0 tvg-rec="0",НТВ Первый отдел
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/167/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Шеф
+#EXTINF:0 tvg-rec="0",НТВ Шеф
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/168/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Невский
+#EXTINF:0 tvg-rec="0",НТВ Невский
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/169/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Балабол
+#EXTINF:0 tvg-rec="0",НТВ Балабол
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/170/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Следствие вели...
+#EXTINF:0 tvg-rec="0",НТВ Следствие вели...
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/172/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
@@ -1247,7 +1247,7 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/16021/index.m3u
 #EXTINF:0 tvg-rec="3",Amedia Hit HD
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/6010/index.m3u8
-#EXTINF:0 tvg-rec="7",Ultra HD Cinema 4K
+#EXTINF:0 tvg-rec="7",Ultra HD Cinema HD
 #EXTGRP:Кино
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/4000/index.m3u8
 #EXTINF:0 tvg-rec="3",Кино UHD
@@ -3437,9 +3437,6 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/15441/index.m3u
 #EXTINF:0 tvg-rec="0",InRating TV HD UA
 #EXTGRP:Музыка
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/16020/index.m3u8
-#EXTINF:0 tvg-rec="0",Радио Шансон HD
-#EXTGRP:Музыка
-http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/16036/index.m3u8
 #EXTINF:0 tvg-rec="0",Kiss Kiss HD IT
 #EXTGRP:Музыка
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/16072/index.m3u8
@@ -3599,10 +3596,10 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31548/index.m3u
 #EXTINF:0 tvg-rec="3",National Geographic orig
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/2336/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Своя игра
+#EXTINF:0 tvg-rec="0",НТВ Своя игра
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/171/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ. Ты супер!
+#EXTINF:0 tvg-rec="0",НТВ Ты Супер!
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/173/index.m3u8
 #EXTINF:0 tvg-rec="7",РЖД ТВ
@@ -3770,7 +3767,7 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/9330/index.m3u8
 #EXTINF:0 tvg-rec="0",Museum TV HD FR
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/7246/index.m3u8
-#EXTINF:0 tvg-rec="7",Home 4K
+#EXTINF:0 tvg-rec="7",Home 4K HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/4002/index.m3u8
 #EXTINF:0 tvg-rec="3",Зал 26 (Триколор)
@@ -4175,7 +4172,7 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/9285/index.m3u8
 #EXTINF:0 tvg-rec="0",Моя Стихия HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/7349/index.m3u8
-#EXTINF:0 tvg-rec="0",Fon TV HD
+#EXTINF:0 tvg-rec="0",FON TV HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/10025/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty BBC FHD
@@ -4241,9 +4238,6 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/18195/index.m3u
 #EXTINF:0 tvg-rec="0",MM Translation HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/18196/index.m3u8
-#EXTINF:0 tvg-rec="0",ЖИВИ!
-#EXTGRP:Познавательные
-http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/19252/index.m3u8
 #EXTINF:0 tvg-rec="0",Точка.РФ HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/19251/index.m3u8
@@ -4295,7 +4289,7 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31705/index.m3u
 #EXTINF:0 tvg-rec="0",Вкус HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31921/index.m3u8
-#EXTINF:0 tvg-rec="0",Bridge Этно HD
+#EXTINF:0 tvg-rec="0",Bridge Лайв HD
 #EXTGRP:Познавательные
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31922/index.m3u8
 #EXTINF:0 tvg-rec="0",Первый Российский Национальный Канал HD
@@ -5474,9 +5468,6 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31732/index.m3u
 #EXTINF:0 tvg-rec="0",Наука UA
 #EXTGRP:Украина | Українські
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31733/index.m3u8
-#EXTINF:0 tvg-rec="0",Obozrevatel TV HD UA
-#EXTGRP:Украина | Українські
-http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31734/index.m3u8
 #EXTINF:0 tvg-rec="0",Перший Міський HD (Кривий Ріг) UA
 #EXTGRP:Украина | Українські
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31736/index.m3u8
@@ -5633,7 +5624,7 @@ http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31816/index.m3u
 #EXTINF:0 tvg-rec="0",Kinowood HD
 #EXTGRP:Украина | Українські
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/31817/index.m3u8
-#EXTINF:0 tvg-rec="0",Твій Серіал HD UA
+#EXTINF:0 tvg-rec="0",Розпакуй Хіт Лайн UA
 #EXTGRP:Украина | Українські
 http://riusiepq.siauliairsavlt.com/iptv/FDKTMVK4RX3EFGUXLGFCCWZP/32115/index.m3u8
 #EXTINF:0 tvg-rec="0",Super+ HD UA
